@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>我的第一個 Vue 頁面</title>
+</head>
+<body>
+
+    <div id="app">
+        <ul>
+          <li v-for="fruit in fruits" :key="fruit">
+            {{ fruit }}
+          </li>
+        </ul>
+      </div>
+      <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+      <script>
+      Vue.createApp({
+        data() {
+          return {
+            fruits: ["蘋果", "香蕉", "芒果", "草莓"]
+          }
+        }
+      }).mount("#app")
+      </script>
+      
+
+</body>
+</html>
